@@ -1,0 +1,1 @@
+"""Clip Factory pipeline package."""

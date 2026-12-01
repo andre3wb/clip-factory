@@ -1,0 +1,9 @@
+.venv/
+tools/
+.cache/
+jobs/
+secrets/
+__pycache__/
+*.pyc
+clip-factory-share.zip
+*.zip

@@ -1,0 +1,14 @@
+{
+  "schedule_times": ["08:00", "12:00", "16:30"],
+  "min_lead_minutes": 20,
+  "tiktok": {
+    "default_action": "schedule",
+    "default_privacy": "public",
+    "delay_seconds": 6.0
+  },
+  "youtube": {
+    "default_action": "schedule",
+    "default_privacy": "private",
+    "delay_seconds": 6.0
+  }
+}
